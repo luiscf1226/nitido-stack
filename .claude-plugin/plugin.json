@@ -1,0 +1,7 @@
+{
+  "name": "nitido-stack",
+  "version": "1.0.0",
+  "description": "Nítido (mejora prompts), pstack (entender, diseñar, verificar) y tstack (revisar, PR, merge) en un solo plugin.",
+  "author": { "name": "luiscf1226" },
+  "license": "MIT"
+}

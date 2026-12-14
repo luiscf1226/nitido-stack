@@ -1,0 +1,11 @@
+{
+  "name": "nitido-stack",
+  "owner": { "name": "luiscf1226" },
+  "plugins": [
+    {
+      "name": "nitido-stack",
+      "source": "./",
+      "description": "Nítido, pstack y tstack en un solo plugin."
+    }
+  ]
+}
